@@ -220,7 +220,7 @@
       </li>`;
     }).join('')}</ul>` : `<div class="empty">Ei kirjauksia. Napauta tehtävää kirjataksesi sen,<br>pidä pohjassa muuttaaksesi kestoa.</div>`;
 
-    return `<div class="split">
+    return `<div class="split log">
       <div class="panel">
         <div class="panel-head">
           <h1>Mitä teit?</h1>
@@ -232,7 +232,7 @@
         </div>
         ${cats}
       </div>
-      <div class="panel">
+      <div class="panel narrow">
         <div class="panel-head"><h1>${isToday ? 'Tänään' : isY ? 'Eilen' : fmtDay(ui.logDate)}</h1></div>
         <div class="day-totals">${PEOPLE.map(p => `<div class="total"><div class="who"><span class="dot ${p}"></span>${esc(pname(p))}</div><div class="val">${fmtMin(t.tasks[p])}</div></div>`).join('')}</div>
         ${splitbar(t.tasks.a, t.tasks.b)}

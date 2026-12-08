@@ -2,6 +2,9 @@
 
 Kahden aikuisen kotitöiden kirjaus- ja tasapainosovellus (PWA). Se on optimoitu taittuvan iPhonen sisänäytölle vaaka-asennossa, ja se toimii myös pystyssä.
 
+**Sovellus:** https://petedepistole.github.io/kotityot/
+**Repo:** https://github.com/PeteDePistole/kotityot
+
 ## Periaatteet
 - **Pelkkä aika ratkaisee.** Jokaisella tehtävällä on yhdessä sovittu kesto. Napautus kirjaa tehtävän tällä kestolla, ja pitkällä painalluksella kestoa voi muuttaa.
 - **Mentaalinen kuorma = vastuualueet.** Alueen omistaja saa sovitun viikkoajan automaattisesti.
@@ -19,7 +22,9 @@ Avaa http://localhost:8080.
 2. Valitse **Add file → Upload files** ja raahaa paketin kaikki tiedostot sivulle. Tiedostot laitetaan repon juureen, ei alikansioon.
 3. Paina **Commit changes**.
 4. Avaa **Settings → Pages**, valitse *Source: Deploy from a branch*, haaraksi `main` ja kansioksi `/ (root)` ja tallenna.
-5. Noin minuutin kuluttua sovellus toimii osoitteessa `https://<käyttäjä>.github.io/kotityot/`.
+5. Noin minuutin kuluttua sovellus toimii osoitteessa https://petedepistole.github.io/kotityot/.
+
+Päivitykset: **Add file → Upload files** ja raahaa muuttuneet tiedostot. Samannimiset tiedostot korvautuvat, ja Pages päivittyy noin minuutissa.
 
 Kaikki polut ovat suhteellisia, joten sovellus toimii myös alikansiossa ilman muutoksia.
 
