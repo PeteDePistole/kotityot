@@ -1,5 +1,5 @@
 ﻿// Offline-välimuisti sovelluksen tiedostoille. Nosta versiota, kun tiedostot muuttuvat.
-const CACHE = 'kotityot-v4';
+const CACHE = 'kotityot-v5';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {

@@ -83,7 +83,7 @@ h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: v
 .view { flex: 1; min-height: 0; padding: 4px var(--pad) 16px; }
 .split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; height: 100%; }
 .split.even { grid-template-columns: 1fr 1fr; }
-.split.log { grid-template-columns: 3.7fr 1fr; }
+.split.log { grid-template-columns: 2.13fr 1fr; }
 .narrow { padding: 16px 14px; }
 .narrow .day-totals { grid-template-columns: 1fr; gap: 8px; }
 .narrow .total { padding: 10px 12px; }
