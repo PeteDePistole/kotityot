@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Kotityöt">
+  <meta name="theme-color" content="#ECECEA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1B1A" media="(prefers-color-scheme: dark)">
+  <title>Kotityöt</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Kotityöt</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab" data-view="log" role="tab">Kirjaa</button>
+      <button class="tab" data-view="week" role="tab">Viikko</button>
+      <button class="tab" data-view="balance" role="tab">Tasapaino</button>
+      <button class="tab" data-view="settings" role="tab">Asetukset</button>
+    </nav>
+    <div class="me-switch" id="meSwitch" aria-label="Kuka kirjaa"></div>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <div id="sheet" class="sheet-backdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true"></div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
