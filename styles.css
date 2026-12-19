@@ -107,7 +107,7 @@ h2::before { content: ""; width: 14px; height: 2px; border-radius: 2px; backgrou
 .brand.tap .bubble { animation: bubble 3s var(--ease) .1s both; }
 /* Sarjakuvapuhekupla käynnistyksessä */
 .bubble {
-  position: absolute; left: 30px; top: 100%; margin-top: 10px; z-index: 6;
+  position: absolute; left: 2px; top: 100%; margin-top: 8px; z-index: 6;
   padding: 7px 14px 8px; border-radius: 18px;
   background: #fff; color: #12302D; border: 2.5px solid #12302D;
   font-family: var(--display); font-size: 19px; line-height: 1; white-space: nowrap;
