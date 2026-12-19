@@ -506,7 +506,15 @@
   /* ---------- Tapahtumat ---------- */
   // Westien napautus: heilautus ja puhekupla uudelleen
   const $brand = document.querySelector('.brand');
+  const $bubble = $brand.querySelector('.bubble');
+  const SAYINGS = ['Wadap!', "C'mon!", 'Take it easy!'];
+  const say = () => {
+    const opts = SAYINGS.filter(s => s !== $bubble.textContent);
+    $bubble.textContent = opts[Math.floor(Math.random() * opts.length)];
+  };
+  $bubble.textContent = SAYINGS[Math.floor(Math.random() * SAYINGS.length)];
   $brand.addEventListener('click', () => {
+    say();
     // Sama animaationimi ei käynnisty uudelleen pelkällä luokanvaihdolla,
     // joten animaatio nollataan ensin.
     const parts = $brand.querySelectorAll('.brand-logo, .bubble');
