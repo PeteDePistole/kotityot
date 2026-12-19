@@ -507,9 +507,13 @@
   // Westien napautus: heilautus ja puhekupla uudelleen
   const $brand = document.querySelector('.brand');
   $brand.addEventListener('click', () => {
-    $brand.classList.remove('tap');
-    void $brand.offsetWidth;
+    // Sama animaationimi ei käynnisty uudelleen pelkällä luokanvaihdolla,
+    // joten animaatio nollataan ensin.
+    const parts = $brand.querySelectorAll('.brand-logo, .bubble');
+    parts.forEach(el => { el.style.animation = 'none'; });
     $brand.classList.add('tap');
+    void $brand.offsetWidth;
+    parts.forEach(el => { el.style.animation = ''; });
   });
 
   document.querySelector('.tabs').addEventListener('click', e => {
