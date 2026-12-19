@@ -37,4 +37,4 @@ Päivityksen jälkeen kasvata `sw.js`-tiedoston `CACHE`-versionumeroa, jotta puh
 Tiedot tallentuvat laitteen selaimeen (localStorage). Kahden puhelimen kirjaukset yhdistetään Asetuksissa: **Vie tiedostoon** toisella ja **Yhdistä tiedostosta** toisella. Jatkossa tämän korvaa pilvisynkronointi (Supabase).
 
 ## Tiedostot
-`index.html` · `styles.css` · `app.js` (kaikki logiikka) · `manifest.webmanifest` · `sw.js` (offline) · `icon*.png/svg` · `serve.ps1`
+`index.html` · `styles.css` · `app.js` (kaikki logiikka) · `manifest.webmanifest` · `sw.js` (offline) · `logo.png · icon-*.png · favicon.png` · `serve.ps1`

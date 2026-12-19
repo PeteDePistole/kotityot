@@ -171,7 +171,16 @@
     renderMe();
     const fn = { log: viewLog, week: viewWeek, balance: viewBalance, settings: viewSettings }[ui.view];
     $view.innerHTML = fn();
+    // Porrastettu sisääntulo vain näkymää vaihdettaessa, ei jokaisella kirjauksella
+    const entering = ui.view !== lastView;
+    lastView = ui.view;
+    $view.classList.toggle('enter', entering);
+    if (entering) {
+      const groups = ['.panel', '.tile', '.entry', '.grid tbody tr', '.breakdown li', '.trend .wk', '.form-row', '.total'];
+      for (const sel of groups) $view.querySelectorAll(sel).forEach((el, i) => el.style.setProperty('--i', Math.min(i, 24)));
+    }
   }
+  let lastView = null;
 
   function renderMe() {
     document.getElementById('meSwitch').innerHTML =
