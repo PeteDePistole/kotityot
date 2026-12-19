@@ -504,6 +504,14 @@
   }
 
   /* ---------- Tapahtumat ---------- */
+  // Westien napautus: heilautus ja puhekupla uudelleen
+  const $brand = document.querySelector('.brand');
+  $brand.addEventListener('click', () => {
+    $brand.classList.remove('tap');
+    void $brand.offsetWidth;
+    $brand.classList.add('tap');
+  });
+
   document.querySelector('.tabs').addEventListener('click', e => {
     const b = e.target.closest('.tab'); if (!b) return;
     ui.view = b.dataset.view; render(); $view.scrollTop = 0;
